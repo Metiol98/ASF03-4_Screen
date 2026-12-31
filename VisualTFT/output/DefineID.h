@@ -50,25 +50,30 @@
 
 #define  _BTN_工作界面_BUTTON19                                                   72
 
+//画面工作界面中按钮Button4按下时的图片
+#define  _IMG_工作界面_BUTTON4_DOWN                                                3
+
+#define  _BTN_工作界面_BUTTON4                                                    82
+
 //画面工作界面中按钮Button18按下时的图片
-#define  _IMG_工作界面_BUTTON18_DOWN                                               3
+#define  _IMG_工作界面_BUTTON18_DOWN                                               4
 
 #define  _BTN_工作界面_BUTTON18                                                   71
 
 #define  _ANIMATION_工作界面_ICON9                                                27
 
 //画面工作界面中动画控件Icon8使用的图片
-#define  _IMG_工作界面_ICON8                                                       4
+#define  _IMG_工作界面_ICON8                                                       5
 
 #define  _ANIMATION_工作界面_ICON8                                                26
 
 //画面工作界面中动画控件Icon7使用的图片
-#define  _IMG_工作界面_ICON7                                                       4
+#define  _IMG_工作界面_ICON7                                                       5
 
 #define  _ANIMATION_工作界面_ICON7                                                25
 
 //画面工作界面中动画控件Icon6使用的图片
-#define  _IMG_工作界面_ICON6                                                       4
+#define  _IMG_工作界面_ICON6                                                       5
 
 #define  _ANIMATION_工作界面_ICON6                                                24
 
@@ -77,30 +82,30 @@
 #define  _TXT_DIS__工作界面_TEXT_DISPLAY10                                        94
 
 //画面工作界面中按钮Button5弹起时的图片
-#define  _IMG_工作界面_BUTTON5_UP                                                  5
+#define  _IMG_工作界面_BUTTON5_UP                                                  6
 
 //画面工作界面中按钮Button5按下时的图片
-#define  _IMG_工作界面_BUTTON5_DOWN                                                6
+#define  _IMG_工作界面_BUTTON5_DOWN                                                7
 
 #define  _BTN_工作界面_BUTTON5                                                     3
 
 #define  _TXT_DIS__工作界面_TEXT_DISPLAY11                                        95
 
 //画面工作界面中按钮Button7弹起时的图片
-#define  _IMG_工作界面_BUTTON7_UP                                                  5
+#define  _IMG_工作界面_BUTTON7_UP                                                  6
 
 //画面工作界面中按钮Button7按下时的图片
-#define  _IMG_工作界面_BUTTON7_DOWN                                                5
+#define  _IMG_工作界面_BUTTON7_DOWN                                                6
 
 #define  _BTN_工作界面_BUTTON7                                                    19
 
 #define  _TXT_DIS__工作界面_TEXT_DISPLAY13                                        20
 
 //画面工作界面中按钮Button8弹起时的图片
-#define  _IMG_工作界面_BUTTON8_UP                                                  5
+#define  _IMG_工作界面_BUTTON8_UP                                                  6
 
 //画面工作界面中按钮Button8按下时的图片
-#define  _IMG_工作界面_BUTTON8_DOWN                                                6
+#define  _IMG_工作界面_BUTTON8_DOWN                                                7
 
 #define  _BTN_工作界面_BUTTON8                                                    13
 
@@ -139,15 +144,30 @@
 #define  _TXT_DIS__工作界面_TEXT_DISPLAY16                                        47
 
 //画面工作界面中按钮Button17按下时的图片
-#define  _IMG_工作界面_BUTTON17_DOWN                                              12
+#define  _IMG_工作界面_BUTTON17_DOWN                                              13
 
 #define  _BTN_工作界面_BUTTON17                                                   70
 
+//画面工作界面中按钮Button2按下时的图片
+#define  _IMG_工作界面_BUTTON2_DOWN                                               14
+
+#define  _BTN_工作界面_BUTTON2                                                    80
+
 #define  _BTN_工作界面_BUTTON10                                                   30
+
+//画面工作界面中按钮Button3按下时的图片
+#define  _IMG_工作界面_BUTTON3_DOWN                                               15
+
+#define  _BTN_工作界面_BUTTON3                                                    81
 
 #define  _BTN_工作界面_BUTTON11                                                   31
 
 #define  _BTN_工作界面_BUTTON12                                                   32
+
+//画面工作界面中按钮Button15按下时的图片
+#define  _IMG_工作界面_BUTTON15_DOWN                                              16
+
+#define  _BTN_工作界面_BUTTON15                                                   83
 
 #define  _BTN_工作界面_BUTTON13                                                   33
 
@@ -172,50 +192,50 @@
 #define  _RECORD_工作界面_RECORD1                                                 23
 
 //画面工作界面中按钮TubeAlert1按下时的图片
-#define  _IMG_工作界面_TUBEALERT1_DOWN                                            13
+#define  _IMG_工作界面_TUBEALERT1_DOWN                                            17
 
 #define  _BTN_工作界面_TUBEALERT1                                                 96
 
 //画面工作界面中按钮TubeAlert2按下时的图片
-#define  _IMG_工作界面_TUBEALERT2_DOWN                                            14
+#define  _IMG_工作界面_TUBEALERT2_DOWN                                            18
 
 #define  _BTN_工作界面_TUBEALERT2                                                 97
 
 //画面工作界面中按钮TubeAlert3按下时的图片
-#define  _IMG_工作界面_TUBEALERT3_DOWN                                            15
+#define  _IMG_工作界面_TUBEALERT3_DOWN                                            19
 
 #define  _BTN_工作界面_TUBEALERT3                                                 98
 
 //画面工作界面中按钮TubeAlert4按下时的图片
-#define  _IMG_工作界面_TUBEALERT4_DOWN                                            16
+#define  _IMG_工作界面_TUBEALERT4_DOWN                                            20
 
 #define  _BTN_工作界面_TUBEALERT4                                                 99
 
 #define  _BTN_SCREEN1_BUTTON11                                                 6
 
 //画面Screen1中按钮Button4按下时的图片
-#define  _IMG_SCREEN1_BUTTON4_DOWN                                            18
+#define  _IMG_SCREEN1_BUTTON4_DOWN                                            22
 
 #define  _BTN_SCREEN1_BUTTON4                                                 32
 
 //画面Screen1中按钮Button3弹起时的图片
-#define  _IMG_SCREEN1_BUTTON3_UP                                              18
+#define  _IMG_SCREEN1_BUTTON3_UP                                              22
 
 #define  _BTN_SCREEN1_BUTTON3                                                 31
 
 //画面Screen1中按钮Button2弹起时的图片
-#define  _IMG_SCREEN1_BUTTON2_UP                                              18
+#define  _IMG_SCREEN1_BUTTON2_UP                                              22
 
 //画面Screen1中按钮Button2按下时的图片
-#define  _IMG_SCREEN1_BUTTON2_DOWN                                            19
+#define  _IMG_SCREEN1_BUTTON2_DOWN                                            23
 
 #define  _BTN_SCREEN1_BUTTON2                                                 30
 
 //画面Screen1中按钮Button1弹起时的图片
-#define  _IMG_SCREEN1_BUTTON1_UP                                              18
+#define  _IMG_SCREEN1_BUTTON1_UP                                              22
 
 //画面Screen1中按钮Button1按下时的图片
-#define  _IMG_SCREEN1_BUTTON1_DOWN                                            19
+#define  _IMG_SCREEN1_BUTTON1_DOWN                                            23
 
 #define  _BTN_SCREEN1_BUTTON1                                                 29
 
@@ -286,7 +306,7 @@
 #define  _TXT_DIS__PUMP1_TEXT_DISPLAY8                                         9
 
 //画面Pump2的背景图片
-#define  _IMG_PUMP2                                                           31
+#define  _IMG_PUMP2                                                           35
 
 #define  _TXT_DIS__PUMP2_TEXT_DISPLAY1                                         1
 
@@ -307,7 +327,7 @@
 #define  _TXT_DIS__PUMP2_TEXT_DISPLAY8                                         9
 
 //画面Pump3的背景图片
-#define  _IMG_PUMP3                                                           31
+#define  _IMG_PUMP3                                                           35
 
 #define  _TXT_DIS__PUMP3_TEXT_DISPLAY1                                         1
 
@@ -328,7 +348,7 @@
 #define  _TXT_DIS__PUMP3_TEXT_DISPLAY8                                         9
 
 //画面Pump4的背景图片
-#define  _IMG_PUMP4                                                           31
+#define  _IMG_PUMP4                                                           35
 
 #define  _TXT_DIS__PUMP4_TEXT_DISPLAY1                                         1
 
@@ -357,7 +377,7 @@
 #define  _TXT_DIS__电机设置_TEXT_DISPLAY7                                          7
 
 //画面电机设置中按钮Button1按下时的图片
-#define  _IMG_电机设置_BUTTON1_DOWN                                               33
+#define  _IMG_电机设置_BUTTON1_DOWN                                               37
 
 #define  _BTN_电机设置_BUTTON1                                                    11
 
@@ -380,17 +400,17 @@
 #define  _TXT_DIS__电机设置_TEXT_DISPLAY19                                        20
 
 //画面电机设置中按钮Button2按下时的图片
-#define  _IMG_电机设置_BUTTON2_DOWN                                               34
+#define  _IMG_电机设置_BUTTON2_DOWN                                               38
 
 #define  _BTN_电机设置_BUTTON2                                                    21
 
 #define  _TXT_DIS__电机设置_TEXT_DISPLAY10                                        10
 
 //画面电机设置中按钮Button3弹起时的图片
-#define  _IMG_电机设置_BUTTON3_UP                                                 34
+#define  _IMG_电机设置_BUTTON3_UP                                                 38
 
 //画面电机设置中按钮Button3按下时的图片
-#define  _IMG_电机设置_BUTTON3_DOWN                                               34
+#define  _IMG_电机设置_BUTTON3_DOWN                                               38
 
 #define  _BTN_电机设置_BUTTON3                                                    22
 
@@ -417,7 +437,7 @@
 #define  _TXT_DIS__方法管理界面_TEXT_DISPLAY1                                        2
 
 //画面方法管理界面中按钮Button2按下时的图片
-#define  _IMG_方法管理界面_BUTTON2_DOWN                                             37
+#define  _IMG_方法管理界面_BUTTON2_DOWN                                             41
 
 #define  _BTN_方法管理界面_BUTTON2                                                   3
 
@@ -454,17 +474,17 @@
 #define  _ANIMATION_方法管理界面_ICON1                                              19
 
 //画面方法管理界面中动画控件Icon2使用的图片
-#define  _IMG_方法管理界面_ICON2                                                    38
+#define  _IMG_方法管理界面_ICON2                                                    42
 
 #define  _ANIMATION_方法管理界面_ICON2                                              20
 
 //画面方法管理界面中动画控件Icon3使用的图片
-#define  _IMG_方法管理界面_ICON3                                                    38
+#define  _IMG_方法管理界面_ICON3                                                    42
 
 #define  _ANIMATION_方法管理界面_ICON3                                              21
 
 //画面方法管理界面中动画控件Icon4使用的图片
-#define  _IMG_方法管理界面_ICON4                                                    38
+#define  _IMG_方法管理界面_ICON4                                                    42
 
 #define  _ANIMATION_方法管理界面_ICON4                                              22
 
@@ -521,7 +541,7 @@
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY14                                        15
 
 //画面泵管管理中按钮Button2按下时的图片
-#define  _IMG_泵管管理_BUTTON2_DOWN                                               45
+#define  _IMG_泵管管理_BUTTON2_DOWN                                               49
 
 #define  _BTN_泵管管理_BUTTON2                                                    16
 
@@ -530,14 +550,14 @@
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY17                                        19
 
 //画面泵管管理中图片image62使用的图片
-#define  _IMG_泵管管理_IMAGE62                                                    43
+#define  _IMG_泵管管理_IMAGE62                                                    47
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY18                                        20
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY19                                        21
 
 //画面泵管管理中图片image63使用的图片
-#define  _IMG_泵管管理_IMAGE63                                                    44
+#define  _IMG_泵管管理_IMAGE63                                                    48
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY20                                        22
 
@@ -548,14 +568,14 @@
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY24                                        27
 
 //画面泵管管理中图片image64使用的图片
-#define  _IMG_泵管管理_IMAGE64                                                    43
+#define  _IMG_泵管管理_IMAGE64                                                    47
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY25                                        28
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY26                                        29
 
 //画面泵管管理中图片image65使用的图片
-#define  _IMG_泵管管理_IMAGE65                                                    44
+#define  _IMG_泵管管理_IMAGE65                                                    48
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY27                                        30
 
@@ -566,21 +586,21 @@
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY31                                        35
 
 //画面泵管管理中图片image66使用的图片
-#define  _IMG_泵管管理_IMAGE66                                                    43
+#define  _IMG_泵管管理_IMAGE66                                                    47
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY32                                        36
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY33                                        37
 
 //画面泵管管理中图片image67使用的图片
-#define  _IMG_泵管管理_IMAGE67                                                    44
+#define  _IMG_泵管管理_IMAGE67                                                    48
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY34                                        38
 
 #define  _TXT_DIS__泵管管理_TEXT_DISPLAY35                                        39
 
 //画面泵管管理中按钮Button6按下时的图片
-#define  _IMG_泵管管理_BUTTON6_DOWN                                               46
+#define  _IMG_泵管管理_BUTTON6_DOWN                                               50
 
 #define  _BTN_泵管管理_BUTTON6                                                    42
 
@@ -627,30 +647,30 @@
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY24                                    24
 
 //画面登记泵管更换时间中按钮button5弹起时的图片
-#define  _IMG_登记泵管更换时间_BUTTON5_UP                                             49
+#define  _IMG_登记泵管更换时间_BUTTON5_UP                                             53
 
 //画面登记泵管更换时间中按钮button5按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON5_DOWN                                           50
+#define  _IMG_登记泵管更换时间_BUTTON5_DOWN                                           54
 
 #define  _BTN_登记泵管更换时间_BUTTON5                                                 5
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY25                                    25
 
 //画面登记泵管更换时间中按钮button6弹起时的图片
-#define  _IMG_登记泵管更换时间_BUTTON6_UP                                             49
+#define  _IMG_登记泵管更换时间_BUTTON6_UP                                             53
 
 //画面登记泵管更换时间中按钮button6按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON6_DOWN                                           50
+#define  _IMG_登记泵管更换时间_BUTTON6_DOWN                                           54
 
 #define  _BTN_登记泵管更换时间_BUTTON6                                                 6
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY26                                    26
 
 //画面登记泵管更换时间中按钮button7弹起时的图片
-#define  _IMG_登记泵管更换时间_BUTTON7_UP                                             49
+#define  _IMG_登记泵管更换时间_BUTTON7_UP                                             53
 
 //画面登记泵管更换时间中按钮button7按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON7_DOWN                                           50
+#define  _IMG_登记泵管更换时间_BUTTON7_DOWN                                           54
 
 #define  _BTN_登记泵管更换时间_BUTTON7                                                 7
 
@@ -667,28 +687,28 @@
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY14                                    14
 
 //画面登记泵管更换时间中图片image32使用的图片
-#define  _IMG_登记泵管更换时间_IMAGE32                                                52
+#define  _IMG_登记泵管更换时间_IMAGE32                                                56
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY10                                    10
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY15                                    15
 
 //画面登记泵管更换时间中图片image33使用的图片
-#define  _IMG_登记泵管更换时间_IMAGE33                                                52
+#define  _IMG_登记泵管更换时间_IMAGE33                                                56
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY11                                    11
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY16                                    16
 
 //画面登记泵管更换时间中图片image34使用的图片
-#define  _IMG_登记泵管更换时间_IMAGE34                                                52
+#define  _IMG_登记泵管更换时间_IMAGE34                                                56
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY12                                    12
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY17                                    17
 
 //画面登记泵管更换时间中按钮button18按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON18_DOWN                                          53
+#define  _IMG_登记泵管更换时间_BUTTON18_DOWN                                          57
 
 #define  _BTN_登记泵管更换时间_BUTTON18                                               18
 
@@ -699,14 +719,14 @@
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY22                                    22
 
 //画面登记泵管更换时间中按钮button20按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON20_DOWN                                          54
+#define  _IMG_登记泵管更换时间_BUTTON20_DOWN                                          58
 
 #define  _BTN_登记泵管更换时间_BUTTON20                                               20
 
 #define  _TXT_DIS__登记泵管更换时间_TEXT_DISPLAY35                                    35
 
 //画面登记泵管更换时间中按钮button21按下时的图片
-#define  _IMG_登记泵管更换时间_BUTTON21_DOWN                                          55
+#define  _IMG_登记泵管更换时间_BUTTON21_DOWN                                          59
 
 #define  _BTN_登记泵管更换时间_BUTTON21                                               21
 
